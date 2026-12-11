@@ -5,7 +5,7 @@
     "gl-matrix": "^3.3.0",
     "hashlru": "^2.3.0",
     "hat": "0.0.3",
-    "mongodb": "^4.17.0",
+    "mongodb": "^7.9.0",
     "mysql": "^2.18.1",
     "perlin-simplex": "^0.0.3",
     "sillyname": "^0.1.0",
